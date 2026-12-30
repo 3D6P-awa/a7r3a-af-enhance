@@ -1,4 +1,8 @@
-# Sony A7R3A AF 增强假设 · 研究日志与离线验证
+# Sony A7R3A AF Enhancement Hypothesis — Research Notes & Offline Verification / AF 增强假设
+
+**English summary** — A research archive testing the A7R3A AF enhancement hypothesis: which AF/AE limits are hardware-fixed (measurement rate, PDAF coverage), what software can improve, and how recognition assist (YOLO/NEON), AF-area messages and the R3→R3A RAM menu port could be integrated. It contains research logs, an AF-assist `.so` skeleton and offline build/verification tools. All results are offline; no real-camera deployment is claimed and no Sony firmware is included. License: non-commercial research only.
+
+**中文摘要** — 本项目是 A7R3A AF 增强假设的研究归档：AF/AE 测量速率、PDAF 覆盖等哪些是硬件上限，软件能增强哪些，以及识别辅助（YOLO/NEON）、AF-area 消息与 R3→R3A 纯 RAM 扩展菜单移植如何接入。仓库含研究日志、AF 辅助 `.so` 骨架和离线构建/校验工具；全部为离线分析，未声称真机部署，也不含 Sony 固件。许可：仅限非商业研究。
 
 > 原 `A7R3A-AF-` 仓库中与 **AF 增强 / 识别辅助 / 扩展菜单移植** 相关内容的独立归档（v1.0，2026-11-27）。
 > 本仓库只包含原创方法、脚本、偏移笔记与离线验证记录；**不包含 Sony 固件、固件 dump、官方更新包、专有二进制或大段反编译代码**。
