@@ -2,6 +2,8 @@
 
 > 原 `A7R3A-AF-` 仓库中与 **AF 增强 / 识别辅助 / 扩展菜单移植** 相关内容的独立归档（v1.0，2026-11-27）。
 > 本仓库只包含原创方法、脚本、偏移笔记与离线验证记录；**不包含 Sony 固件、固件 dump、官方更新包、专有二进制或大段反编译代码**。
+>
+> **版权与许可**：原创内容版权 © 2026 3D6P-awa（A7R3A Research Contributors），采用《A7R3A 研究非商业许可 v1.0》（见 [LICENSE](LICENSE)）：仅限个人学习、非商业研究与非营利教学；**未经书面许可禁止商用、倒卖、转售、付费再分发、付费墙/会员分发及打包销售**（商业授权请联系 GitHub @3D6P-awa）。上游/第三方内容遵循各自许可证。
 
 ---
 
@@ -144,5 +146,6 @@ zig cc -target arm-linux-gnueabi -mcpu=cortex_a5 -mthumb -shared -ffreestanding 
 
 ## 8. 许可与合规
 
-- 原创内容采用 MIT 许可证（见 `LICENSE`）。上游项目与素材遵循各自许可证（见 `NOTICE`、`DISCLAIMER.md`）。
+- 原创内容版权 © 2026 3D6P-awa（A7R3A Research Contributors），采用 **《A7R3A 研究非商业许可 v1.0》**（见 [LICENSE](LICENSE)）：仅限个人学习、非商业研究与非营利教学；**未经书面许可，禁止商用、倒卖、转售、付费再分发、付费墙/会员分发、打包销售或以任何方式收费提供**（商业授权请联系 GitHub @3D6P-awa）。
+- 上游项目与第三方素材遵循各自许可证（见 `NOTICE`、`DISCLAIMER.md`）；其中 `a7r3a-addon-port/` 源自 `Kevin2651486613/a7r3-ram-extension-menu`（MIT），其衍生部分仍适用 MIT。
 - Sony 固件版权归 Sony 所有；本仓库不分发固件/dump/官方包。逆向工程仅用于互操作性与安全研究，请遵守所在地法律法规。
